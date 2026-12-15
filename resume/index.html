@@ -59,7 +59,7 @@ function toggleTheme(){var r=document.documentElement,t=r.dataset.theme==='dark'
   <p class="rstack">Python · DINOv3 · JavaScript</p>
 </div><div class="ritem">
   <div class="rhead"><h3><a href="https://github.com/unknownamed/cse-curriculum-chatbot">컴공 학사 길잡이</a></h3><span>2026.08 – 진행 중</span></div>
-  <p class="rsub">지식그래프 기반 학사 질의응답 챗봇 · 1인 · 기획 · 개발 · 운영 전체 · 연구실 과제</p>
+  <p class="rsub">지식그래프 기반 학사 질의응답 챗봇 · 기획 · 개발 · 운영 전체 · 연구실 과제</p>
   
   <ul><li>교육과정 PDF와 담당자 답변을 지식그래프(항목 461개, 관계 624개)로 구축하고 Neo4j로 조회</li><li>모델은 질문 이해와 답 작성에 두 번만 쓰고, 세기·거르기는 프로그램이 맡는 5단계 답변 과정 설계</li><li>답에 근거 없는 숫자나 학수번호가 있으면 내보내지 않는 검사 단계 구현</li><li>Qwen 27B를 llama.cpp로 GPU 한 장에서 서빙, MTP 추측 디코딩으로 생성 속도 약 2배</li><li>웹·모델 서버 감시자를 두어 장애 시 각각 약 24초·41초 안에 자동 복구</li><li><b>처음 보는 질문 세트 통과율 90.7%, 평균 응답 7.6초</b></li></ul>
   <p class="rstack">Python · Neo4j · llama.cpp · Qwen</p>
