@@ -105,5 +105,6 @@ footer{padding:56px 0 40px;color:var(--muted);font-size:14px}
   h1{font-size:32px}
   .cols,.two{grid-template-columns:minmax(0,1fr);gap:20px}
   .timeline li,.skills div,.others li{grid-template-columns:minmax(0,1fr);gap:2px}
+  .certs li{flex-direction:column;gap:2px}
 }
 @media print{.top{display:none}}
